@@ -40,7 +40,7 @@ export const Scene5LoveLetter: React.FC<Scene5Props> = ({ letter, husbandName, o
           <span>A Sealed Message For Your Eyes Only</span>
         </div>
         <h2 className="text-3xl sm:text-5xl font-bold font-serif text-white tracking-tight">
-          Interactive Love Letter 💌
+          Love Letter 💌
         </h2>
       </div>
 

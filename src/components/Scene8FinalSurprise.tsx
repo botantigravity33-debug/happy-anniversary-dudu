@@ -106,11 +106,11 @@ export const Scene8FinalSurprise: React.FC<Scene8Props> = ({ finalData, husbandN
               </h3>
 
               {/* Large Portrait Frame */}
-              <div className="max-w-lg mx-auto relative aspect-[16/10] sm:aspect-[16/9] rounded-2xl overflow-hidden border-4 border-amber-300/40 shadow-2xl">
+              <div className="max-w-lg mx-auto relative rounded-2xl overflow-hidden border-4 border-amber-300/40 shadow-2xl bg-slate-950/60">
                 <img
                   src={finalData.photoUrl}
                   alt="Our Favorite Picture"
-                  className="w-full h-full object-cover"
+                  className="w-full h-auto max-h-[70vh] object-contain mx-auto block"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
                 <div className="absolute bottom-3 left-4 right-4 text-left">

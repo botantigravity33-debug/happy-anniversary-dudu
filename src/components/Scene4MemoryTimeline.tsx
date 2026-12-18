@@ -114,7 +114,7 @@ export const Scene4MemoryTimeline: React.FC<Scene4Props> = ({ events, onNext }) 
           onClick={() => { soundFx.playPop(); onNext(); }}
           className="inline-flex items-center gap-3 px-8 py-4 text-base sm:text-lg font-semibold text-white bg-gradient-to-r from-rose-500 to-pink-600 rounded-full shadow-xl hover:scale-105 active:scale-95 transition-all duration-300 cursor-pointer"
         >
-          <span>"Interactive Love Letter" 💌</span>
+          <span>"Love Letter" 💌</span>
           <ArrowRight className="w-5 h-5" />
         </button>
       </div>
