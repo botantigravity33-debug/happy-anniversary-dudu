@@ -70,7 +70,7 @@ export const FloatingAudioPlayer: React.FC<FloatingAudioPlayerProps> = ({ bgMusi
             <Disc className={`w-5 h-5 ${isPlaying ? 'animate-spin' : ''}`} style={{ animationDuration: '4s' }} />
           </div>
           <span className="text-xs font-medium hidden sm:inline text-rose-200">
-            {isPlaying ? "Romantic Soundtrack" : "Play Music"}
+            {isPlaying ? "Gehra Hua ❤️" : "Play Music"}
           </span>
         </button>
 

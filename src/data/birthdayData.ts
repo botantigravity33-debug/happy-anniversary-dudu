@@ -40,7 +40,7 @@ export const BIRTHDAY_DATA = {
   birthDate: "Our Anniversary",
   
   // Background music audio - soft romantic ambient piano soundtrack
-  bgMusicUrl: "https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=romantic-piano-112199.mp3",
+  bgMusicUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/54/86/f0548619-1315-d4b2-ebf0-e49703172635/mzaf_6092301650198427295.plus.aac.p.m4a",
   
   // Scene 1: Reveal Text
   revealSubheading: "Today isn't just another day...",
@@ -198,7 +198,7 @@ export const BIRTHDAY_DATA = {
       title: "THE BEGINNING",
       subtitle: "Where everything started...",
       description: "That magical moment when our paths crossed. Neither of us knew that day would change the rest of our lives forever.",
-      photoUrl: "images/photo1.jpg",
+      photoUrl: "images/timeline-beginning.jpg",
       badge: "First Glance"
     },
     {
@@ -216,7 +216,7 @@ export const BIRTHDAY_DATA = {
       title: "THE LAUGHTER",
       subtitle: "All those moments when you made everything better...",
       description: "Road trips, endless smiles, silly selfies, and finding pure joy in every single day together.",
-      photoUrl: "images/photo3.jpg",
+      photoUrl: "images/timeline-laughter.jpg",
       badge: "Pure Joy"
     },
     {
@@ -254,38 +254,70 @@ export const BIRTHDAY_DATA = {
   quiz: [
     {
       id: 1,
-      question: "Where did we first share our favorite moment?",
-      options: ["On a quiet late-night walk", "At a cozy little coffee shop", "During our romantic evening date", "In the car singing our songs"],
-      correctIndex: 1,
-      funFact: "It felt like time literally stood still for both of us! ❤️"
+      question: "What do you feel most when we’re together?",
+      options: ["A) At peace", "B) Truly understood", "C) Deeply loved", "D) Comfortable"],
+      correctIndex: 0,
+      funFact: "Being with you feels like home in every single way. ❤️"
     },
     {
       id: 2,
-      question: "Who is more likely to order extra dessert?",
-      options: ["You (Without hesitation!)", "Me (Always hungry!)", "Both of us together", "Neither, we share!"],
+      question: "What is something I bring into your life?",
+      options: [
+        "A) Happiness",
+        "B) Emotional security",
+        "C) Motivation to become better",
+        "D) A reason to smile on difficult days"
+      ],
       correctIndex: 0,
-      funFact: "And that's why we make the sweetest team! 🍰"
+      funFact: "And you bring all of this and so much more into mine! ✨"
     },
     {
       id: 3,
-      question: "Who said 'I love you' first?",
-      options: ["You (Bold & romantic!)", "Me (I couldn't hold it in!)", "We said it at the exact same time", "It was obvious without words"],
+      question: "If you could describe my presence in your life, what would it be?",
+      options: [
+        "A) A safe place",
+        "B) A beautiful surprise",
+        "C) An Unexpected Blessing",
+        "D) Favourite part of every day"
+      ],
       correctIndex: 0,
-      funFact: "And my heart melted completely! 💕"
+      funFact: "You are truly my 11:11 wish come true. 💕"
     },
     {
       id: 4,
-      question: "Who is more dramatic when they get hungry? 😂",
-      options: ["Definitely You!", "100% Me!", "We get hangry together!", "It's a tie!"],
-      correctIndex: 1,
-      funFact: "Haha! Good thing food cures everything! 🍕"
+      question: "What do you secretly wish I would never stop doing?",
+      options: [
+        "A) Physical Touch",
+        "B) All the Mischiefs",
+        "C) Endless Talks",
+        "D) Making you feel special"
+      ],
+      correctIndex: 3,
+      funFact: "Promise I'll never stop, not even for a day! 😘"
     },
     {
       id: 5,
-      question: "Who loves the other more?",
-      options: ["You love me more!", "I love you more!", "It's an infinite loop of love ❤️", "Impossible to measure!"],
+      question: "What is the one thing about us that you treasure most?",
+      options: [
+        "A) The little moments",
+        "B) The way we understand each other",
+        "C) The comfort of being ourselves",
+        "D) The feeling that we're a team"
+      ],
+      correctIndex: 0,
+      funFact: "Every little moment with you means the world to me. ❤️"
+    },
+    {
+      id: 6,
+      question: "What do you want our life to look like in ten years?",
+      options: [
+        "A) A cozy home",
+        "B) Traveling together",
+        "C) Same as now, but more",
+        "D) Enjoying family life"
+      ],
       correctIndex: 2,
-      funFact: "Correct! Our love is endless! ✨"
+      funFact: "As long as I'm holding your hand, every year will be magical. 🥂"
     }
   ] as QuizQuestion[],
 
@@ -295,6 +327,6 @@ export const BIRTHDAY_DATA = {
     heading: "YOU ARE MY FAVORITE PERSON IN THE WORLD ❤️",
     subheading: "Happy Anniversary, My Love.",
     tagline: "Here's to another year of us.",
-    photoUrl: "images/photo8.jpg",
+    photoUrl: "images/final-surprise.jpg",
   }
 };
